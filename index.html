@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alan Meda | Backend Developer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #00d2ff;
+            --secondary: #3a7bd5;
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 1px solid var(--card-bg);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: -1px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .contact-info {
+            margin-top: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            color: var(--text-muted);
+        }
+
+        .contact-info span i {
+            color: var(--primary);
+            margin-right: 5px;
+        }
+
+        /* Layout */
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .main-content { grid-template-columns: 1fr; }
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: var(--primary);
+            border-left: 4px solid var(--primary);
+            padding-left: 10px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        /* Skills */
+        .skill-tag {
+            display: inline-block;
+            background: #334155;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 4px;
+            border: 1px solid #475569;
+        }
+
+        /* Timeline */
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item h3 {
+            font-size: 1.1rem;
+            color: var(--text);
+        }
+
+        .item .date {
+            font-size: 0.85rem;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .item p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-top: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>ALAN MEDA AMIGO</h1>
+            <p style="font-size: 1.2rem; font-weight: 300;">Desarrollador Backend & Diseñador Gráfico</p>
+            <div class="contact-info">
+                <span><i class="fas fa-envelope"></i> alanmeda@gmail.com</span>
+                <span><i class="fas fa-map-marker-alt"></i> Vila-seca, España</span>
+                <span><i class="fas fa-birthday-cake"></i> 22 años</span>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <aside>
+                <section>
+                    <h2>Habilidades</h2>
+                    <div class="card">
+                        <p style="margin-bottom: 10px; color: var(--primary); font-weight: bold;">Backend</p>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Spring Boot</span>
+                        
+                        <p style="margin-top: 15px; margin-bottom: 10px; color: var(--primary); font-weight: bold;">Diseño</p>
+                        <span class="skill-tag">Photoshop</span>
+                        <span class="skill-tag">Illustrator</span>
+                        <span class="skill-tag">UI/UX</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Idiomas</h2>
+                    <div class="card">
+                        <p><strong>Castellano:</strong> Nativo</p>
+                        <p><strong>Catalán:</strong> Nativo</p>
+                        <p><strong>Alemán:</strong> Intermedio (B1)</p>
+                        <p><strong>Inglés:</strong> Básico (A2)</p>
+                    </div>
+                </section>
+            </aside>
+
+            <main>
+                <section>
+                    <h2>Sobre mí</h2>
+                    <p>Desarrollador en formación con una sólida base en diseño gráfico, lo que me permite tener una visión técnica y estética de los proyectos. Especializado en lógica de servidor (Backend) y apasionado por la eficiencia del código y la arquitectura de datos.</p>
+                </section>
+
+                <section>
+                    <h2>Experiencia Laboral</h2>
+                    <div class="card">
+                        <div class="item">
+                            <h3>Gestión de Fotografía y Atención al Cliente</h3>
+                            <span class="date">Temporada de Verano | PortAventura World</span>
+                            <p>Responsable del flujo de captura, edición rápida y venta de material fotográfico. Durante este periodo perfeccioné mi capacidad de trabajo bajo presión, resolución de conflictos y habilidades comunicativas en entornos multiculturales con alta afluencia de público.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Educación</h2>
+                    <div class="card">
+                        <div class="item">
+                            <h3>Grado Superior DAM (En curso)</h3>
+                            <p>Desarrollo de Aplicaciones Multiplataforma.</p>
+                        </div>
+                        <div class="item">
+                            <h3>Bootcamp DAW</h3>
+                            <p>Especialización en Desarrollo de Aplicaciones Web.</p>
+                        </div>
+                        <div class="item">
+                            <h3>Grado Superior de Diseño Gráfico</h3>
+                            <p>Enfoque en identidad visual y comunicación digital.</p>
+                        </div>
+                        <div class="item">
+                            <h3>Bachillerato</h3>
+                            <p>Vila-seca, España.</p>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+
+        <footer>
+            &copy; 2024 Alan Meda Amigo - Construido con HTML y CSS
+        </footer>
+    </div>
+
+</body>
+</html>
